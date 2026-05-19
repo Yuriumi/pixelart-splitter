@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-500: #14b8a6;
+}
+
+.bg-checkerboard {
+  background-color: #0F1115;
+  background-image: linear-gradient(45deg, #1A1D23 25%, transparent 25%),
+    linear-gradient(-45deg, #1A1D23 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1A1D23 75%),
+    linear-gradient(-45deg, transparent 75%, #1A1D23 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.hide-arrows::-webkit-outer-spin-button,
+.hide-arrows::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.hide-arrows[type=number] {
+  -moz-appearance: textfield;
+}

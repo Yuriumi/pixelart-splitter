@@ -1,0 +1,6 @@
+{
+  "name": "PixelArt Splitter",
+  "description": "A tool to split pixel art into multiple layers based on luminance ranges for easy processing and downloading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
